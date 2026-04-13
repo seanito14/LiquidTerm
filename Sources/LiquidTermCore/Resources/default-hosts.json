@@ -1,0 +1,38 @@
+[
+  {
+    "id": "A1B2C3D4-0001-4000-8000-000000000001",
+    "name": "Mac mini",
+    "hostname": "100.103.194.89",
+    "port": 22,
+    "user": "z",
+    "authMethod": {
+      "key": {
+        "privateKeyPath": "~/.ssh/id_ed25519"
+      }
+    }
+  },
+  {
+    "id": "A1B2C3D4-0002-4000-8000-000000000002",
+    "name": "ThinkPad",
+    "hostname": "100.96.173.20",
+    "port": 22,
+    "user": "x",
+    "authMethod": {
+      "key": {
+        "privateKeyPath": "~/.ssh/id_ed25519"
+      }
+    }
+  },
+  {
+    "id": "A1B2C3D4-0003-4000-8000-000000000003",
+    "name": "Nina",
+    "hostname": "100.117.138.43",
+    "port": 22,
+    "user": "Juana",
+    "authMethod": {
+      "key": {
+        "privateKeyPath": "~/.ssh/id_ed25519"
+      }
+    }
+  }
+]
